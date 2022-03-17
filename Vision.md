@@ -3,8 +3,9 @@ In order to train the vision model, we had to make a dataset. More than 400 [pho
 
 The [OpenLabeling](https://github.com/Cartucho/OpenLabeling ) free software was used for the dataset labeling.
 
-## Algorythm
-Tensorflow machine learning algorythms were used to train the system. More information about this model can be found [here](https://drive.google.com/drive/u/1/folders/1tH4pHXVTu7ubQauUJZzbj4H8vPTYeZsi
+## Algorithm
+Tensorflow machine learning algorithms were used to train the system. More information about this model can be found [here](https://drive.google.com/drive/u/1/folders/1tH4pHXVTu7ubQauUJZzbj4H8vPTYeZsi)
+
 ![vision2](https://user-images.githubusercontent.com/54320122/158785625-e4f336e0-0879-4af4-ad1e-503e3b0603af.png)
 ![vision1](https://user-images.githubusercontent.com/54320122/158785631-afb09e42-0e50-4ce7-bcfd-cafd4fc092b6.png)
 )
