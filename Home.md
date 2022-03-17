@@ -7,6 +7,6 @@ PENDIENTE
 * Simulation
 * Navigation
 * Vision
-* Mechanisms
+* Mechanisms control
 * Teleoperation
 * Autonomous
